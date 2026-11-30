@@ -67,7 +67,7 @@ def headline(code, city):
 
 def title(code, city):
     return (f"<b>Who carries the passengers at {code}?</b>"
-            f"<br><sup>{headline(code, city)}. Pick another airport from the menu; hover for each year's shares.</sup>")
+            f"<br><sup>{headline(code, city)}.</sup>")
 
 
 frames = {row.airport: wide(row.airport).where(lambda x: x >= 0.003) for row in airports.itertuples()}
@@ -106,7 +106,7 @@ fig.update_layout(
     )],
     annotations=[dict(
         text="Source: U.S. Bureau of Transportation Statistics, T-100 Domestic Market (U.S. carriers)."
-             "<br>The 30 busiest airports in the latest year. Sample years only. Airlines are counted separately until they merged; "
+             "<br>The 30 busiest airports in the latest year. Sample years only. <br>Airlines are counted separately until they merged; "
              "owned regional carriers are counted with their parent."
              "<br>Independent regionals are several airlines grouped together. Shares under 0.3% are not shown.",
         x=0, y=-0.1, xref="paper", yref="paper", showarrow=False, xanchor="left", yanchor="top", align="left",

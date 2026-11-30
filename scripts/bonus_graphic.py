@@ -22,7 +22,7 @@ RULES = [
     ("southwest", "Southwest"), ("airtran", "AirTran"),
     ("alaska airlines", "Alaska"), ("virgin america", "Virgin America"),
     ("jetblue", "JetBlue"), ("spirit air", "Spirit"), ("frontier", "Frontier"), ("lynx", "Frontier"),
-    ("hawaiian airlines", "Hawaiian"), ("regional (independent)", "Independent regionals"),
+    ("hawaiian airlines", "Hawaiian"), ("regional (independent)", "Indep. regionals"),
 ]
 
 

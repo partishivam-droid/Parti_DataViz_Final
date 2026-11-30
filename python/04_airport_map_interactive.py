@@ -69,12 +69,12 @@ fig.update_layout(
     font=dict(family=FONT, color=INK),
     coloraxis_colorbar=dict(
         title="Share held by<br>largest airline", tickformat=".0%",
-        len=0.6, thickness=14,
+        len=0.4, thickness=10,
     ),
     margin=dict(l=10, r=10, t=90, b=70),
     annotations=[dict(
         text="Source: U.S. Bureau of Transportation Statistics, T-100 Domestic Market (U.S. carriers); airport coordinates: OpenFlights. "
-             "Marker size = passengers boarding per year.",
+             "Marker size = yearly boardings",
         x=0, y=-0.08, xref="paper", yref="paper", showarrow=False, xanchor="left",
         font=dict(size=11, color=MUTED),
     )],
