@@ -8,6 +8,8 @@ OUT = "figures/04_airport_map_interactive.html"
 FONT = "Helvetica Neue, Arial, sans-serif"
 INK, MUTED, BG = "#1F2937", "#6B7280", "#FFFFFF"
 
+TOPOJSON_URL = "https://cdn.jsdelivr.net/npm/plotly.js@4.1.1/dist/topojson/"
+
 airports = pd.read_csv(
     AIRPORTS, header=None, na_values="\\N",
     usecols=[4, 6, 7], names=["airport", "lat", "lon"], index_col=False,
@@ -81,7 +83,9 @@ fig.update_layout(
     sliders=[dict(currentvalue=dict(prefix="Year: "))],
 )
 
-html = fig.to_html(include_plotlyjs=True, full_html=True)
-assets = open("data/external/plotly-geo-assets.js", encoding="utf-8").read()
-html = html.replace("<head>", "<head><script>" + assets + "</script>", 1)
+html = fig.to_html(
+    include_plotlyjs=True,
+    full_html=True,
+    config={"topojsonURL": TOPOJSON_URL},
+)
 open(OUT, "w", encoding="utf-8").write(html)
