@@ -8,7 +8,7 @@ SHARES = "data/processed/airport_carrier_shares_as_reported.csv"
 CONC = "data/processed/airport_concentration_as_reported.csv"
 OUT = "figures/06_hub_explorer_interactive.html"
 N_AIRPORTS = 30
-DEFAULT_AIRPORT = "CLT"
+DEFAULT_AIRPORT = "DCA"
 
 AIRLINES = {
     "American": "#D2232A", "US Airways": "#DD5A5F", "America West": "#E89194", "TWA": "#F2C1C3",

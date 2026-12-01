@@ -3,12 +3,11 @@ import plotly.express as px
 
 DATA = "data/processed/airport_concentration_as_reported.csv"
 AIRPORTS = "data/external/airports.dat"
+GEO_ASSETS = "data/external/plotly-geo-assets.js"
 OUT = "figures/04_airport_map_interactive.html"
 
 FONT = "Helvetica Neue, Arial, sans-serif"
 INK, MUTED, BG = "#1F2937", "#6B7280", "#FFFFFF"
-
-TOPOJSON_URL = "https://cdn.jsdelivr.net/npm/plotly.js@4.1.1/dist/topojson/"
 
 airports = pd.read_csv(
     AIRPORTS, header=None, na_values="\\N",
@@ -83,9 +82,8 @@ fig.update_layout(
     sliders=[dict(currentvalue=dict(prefix="Year: "))],
 )
 
-html = fig.to_html(
-    include_plotlyjs=True,
-    full_html=True,
-    config={"topojsonURL": TOPOJSON_URL},
-)
+html = fig.to_html(include_plotlyjs=True, full_html=True)
+assets = open(GEO_ASSETS, encoding="utf-8").read()
+assert assets.startswith("window.PlotlyGeoAssets"), "geo assets file is wrong or empty"
+html = html.replace("<head>", "<head><script>" + assets + "</script>", 1)
 open(OUT, "w", encoding="utf-8").write(html)
