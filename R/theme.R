@@ -54,6 +54,6 @@ theme_story <- function(base_size = 13, base_family = "sans") {
     )
 }
 
-source_line <- "Source: U.S. Bureau of Transportation Statistics, T-100 Domestic Market (U.S. carriers); author's calculations."
+source_line <- "Source: U.S. Bureau of Transportation Statistics, T-100 Domestic Market (U.S. carriers)."
 
 data_dir <- "data/processed"

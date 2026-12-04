@@ -72,7 +72,7 @@ svg{width:100%;height:auto;display:block}
 <h1>Did the same airports recover?</h1>
 <p class="sub">Each dot is one of the 99 airports that had at least 500,000 boardings in 2000, followed through time. Dots sort into columns by how much of the airport's traffic the largest airline carries. If you use the widgets, the outlined dots changed column since the previous year shown. Dot size = boardings per year. Hover for details.</p>
 <div id="ctl"></div><div id="note"></div><div id="chart"></div>
-<div class="src">Source: U.S. Bureau of Transportation Statistics, T-100 Domestic Market (U.S. carriers); author's calculations. Largest airline is shown as reported in each year, so merged carriers appear under their old names until the merger. Airports without data in a year are hidden.</div>
+<div class="src">Source: U.S. Bureau of Transportation Statistics, T-100 Domestic Market (U.S. carriers). Largest airline is shown as reported in each year, so merged carriers appear under their old names until the merger. Airports without data in a year are hidden.</div>
 </div><div id="tip"></div>
 <script>__D3__</script>
 <script>(()=>{

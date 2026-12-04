@@ -1,7 +1,7 @@
 # Market Concentration in the U.S. Airline Industry
 
-This is a Quarto website. The rendered site is in `docs/`. Open
-`docs/index.html` to view it, or use the public hosting link.
+This is a Quarto website. The rendered site is in `_site/`. Open
+`_site/index.html` to view it, or use the public hosting link.
 
 ## Data
 The raw BTS T-100 Domestic Market (U.S. Carriers) data is included in
